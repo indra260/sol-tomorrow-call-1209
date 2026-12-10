@@ -1,98 +1,119 @@
-# DUEL — SOL Tomorrow: The Sharpest One-Line Call
+# DUEL v2 — SOL Tomorrow: The Sharpest One-Line Call
 
-Thesis: fade a crowded squeeze with a named seller the field is not quoting,
-instead of repeating the generic breakout-trap or momentum-chase angles.
+Thesis: keep v1's fade of the $63.27 squeeze, but sharpen the seller and
+add the thing v1 lacked — a stated invalidation level. A strategist call
+that names where it is wrong reads as conviction, not hedging.
 
-## Verified price anchor (checked before writing any number)
+## Fresh tape and facts (checked 9 Dec 2026, ~22:40 UTC)
 
-- Finnhub SOL/USDT (Binance), snapshot 2026-12-09 15:37:32 UTC: last
-  $62.76, open $58.80, intraday high $63.27, low $58.60, previous close
-  $58.80, +6.73% on the day.
-- Prior daily candles from the same feed: 6 Dec high $63.00, close $61.20;
-  7 Dec high $62.97, close $59.15; 8 Dec high $61.16, close $59.70.
-  So $63.00-$63.27 is a triple-tested ceiling, not a fresh breakout zone.
-- Catalyst reporting found 9 Dec: Lookonchain reported Forward Industries,
-  the largest Solana treasury company, deposited 636,000 SOL (about $38.65M,
-  7.3% of its 8.73M SOL) into FalconX on 8 Dec (via CoinGabbar, 9 Dec).
-  A deposit is not a confirmed sale; the call takes the conviction side
-  that an OTC desk holding that size works it into squeeze liquidity.
-- Also verified but not used as the single catalyst: US spot SOL ETFs saw
-  $12.22M net outflows on 8 Dec, largest since 10 Nov (SoSoValue via
-  FXStreet/TokenPost); a short-liquidation cluster sits near $65 and a
-  close above $62.97 opens it (TradingNews, 8 Dec).
-- Public competitor example already uses the bearish trap angle
-  ($60.85 close, stalls under $63.27, breakout longs trapped), so that
-  exact mechanism is spent and every candidate below avoids copying it.
+- Finnhub SOL/USDT (Binance), 2026-12-09 22:36:41 UTC: last $62.26,
+  open $59.93, high $63.27, low $58.88, previous close $59.94, +3.87%.
+  The $63.27 high still stands: third rejection of the ceiling after
+  $63.00 (6 Dec) and $62.97 (7 Dec). Prior closes: 8 Dec $59.70,
+  7 Dec $59.15, 6 Dec $61.20.
+- The Fed hiked 25bp to 4.00%-4.25% at 19:00 UTC on 9 Dec; Bitcoin
+  slipped back below $50,000 after the announcement. US CPI lands
+  Thursday 10 Dec 13:30 UTC, before the 15:15 UTC final.
+- Lookonchain: two wallets linked to Forward Industries chair Kyle
+  Samani sent 811,719 SOL (about $53.1M) to FalconX and Wintermute over
+  the ten days to 7 Dec; only part is confirmed turned into cash, and
+  Forward says the wallets are not the company's. Separately, Forward
+  itself deposited 636,000 SOL to FalconX and says it is NOT selling —
+  the deposits are fwdSOL-redemption treasury management. That denial
+  weakens v1's exact premise ("FalconX works Forward Industries'
+  636,000 SOL") and is why the Samani-linked flow, which nobody has
+  denied moving, is the sharper seller to name.
+- Also verified: US spot SOL ETFs lost $12.22M on 8 Dec, led by FSOL's
+  $9.27M, largest outflow since 10 Nov; DeFi Development bought for a
+  13th straight week and holds 2.63M SOL; a short-liquidation cluster
+  sits near $65; the hike was 94.9% priced in futures beforehand.
 
-Level logic for the winner: $59.38 sits just under the 8 Dec close
-($59.70) and above today's $58.60 low — a full unwind of the squeeze
-premium without claiming a crash through support.
+Level logic (unchanged from v1, still anchored): $59.38 sits just under
+the 8 Dec close ($59.70) and above the 9 Dec low ($58.88) — a full
+unwind of the squeeze premium without claiming a crash through support.
 
-## Rubric (judge brief, /25)
+## Rubric (/25, five criteria scored /5 each)
 
-Complete call (level + day + one catalyst) /5, concrete mechanism
-(who sells/buys, why, how it prints by tomorrow) /5, conviction /5,
-clean one-sentence read /5, angle the field will not have /5.
+Ketajaman call, level harga konkret, alasan (mekanisme katalis),
+risiko/invalidasi, keringkasan. REPLACE only if the best new candidate
+beats the incumbent by at least 1.5.
 
-## Twelve candidates, both directions
+## Incumbent (v1)
 
-1. BEAR, named seller: "SOL closes tomorrow, Thursday, at $59.38 as
-   FalconX works Forward Industries' 636,000 SOL into the $63.27 squeeze
-   and the chase bid runs out." — 24/25. Complete, named seller with an
-   exact size, mechanism prints by tomorrow, angle nobody else quotes.
-   Loses one point: a deposit is not yet a proven sale.
-2. BULL, liquidation magnet: "SOL closes tomorrow, Thursday, at $65.18:
-   a third push through $63.27 forces shorts who faded $63.00 and $62.97
-   to cover into the $65 liquidation cluster." — 23/25. Very concrete and
-   uses the triple test, but $65 breakout calls are the obvious bull
-   script for the whole field.
-3. BEAR, ETF flow: "SOL closes tomorrow, Thursday, at $59.84: Tuesday's
-   $12.22M spot-ETF outflow, the largest since November 10, leaves no
-   institutional bid under today's $63.27 squeeze." — 22/25. Real number,
-   real seller class, but ETF outflow is the headline everyone is quoting.
-4. BULL, Fed relief: "SOL closes tomorrow, Thursday, at $64.72: a dovish
-   Fed surprise today sends sidelined perp shorts covering through the
-   $63.27 high they defended all week." — 20/25. Timely, but it bets on
-   an unknown decision and the mechanism is generic short covering.
-5. BEAR, triple rejection: "SOL closes tomorrow, Thursday, at $60.12:
-   $63.00, $62.97 and now $63.27 is a ceiling with three rejections, and
-   range sellers reload it before the weekend." — 20/25. Clean structure
-   read, yet it is the competitor's trap angle in different clothes.
-6. BULL, quantum roadmap: "SOL closes tomorrow, Thursday, at $64.35:
-   buyers front-run Solana's March 2027 post-quantum phase now that the
-   $52 panic low has held for five sessions." — 18/25. Distinctive, but a
-   2027 milestone is a weak reason for tomorrow's exact close.
-7. BEAR, treasury overhang vague: "SOL closes tomorrow, Thursday, at
-   $58.91: a treasury holder moving coins to an OTC desk hangs over every
-   rally until the desk is done." — 18/25. Right angle, but unnamed and
-   unnumbered, so it reads as a rumour next to candidate 1.
-8. BULL, momentum: "SOL closes tomorrow, Thursday, at $65.60: today's
-   6.7% squeeze from $58.80 is short covering, and covering begets
-   covering above $63.27." — 17/25. Conviction without a named buyer or
-   a reason the covering must continue tomorrow.
-9. BEAR, extreme fear: "SOL closes tomorrow, Thursday, at $59.05: with
-   Fear and Greed at 6, today's bounce is exit liquidity, not a bottom."
-   — 16/25. Punchy, but sentiment is a mood, not a mechanism with a seller.
-10. BULL, ETF reversal: "SOL closes tomorrow, Thursday, at $63.88: one
-    green ETF print after Tuesday's outflow flips allocators back in
-    above the $62.97 trigger." — 16/25. Needs an unreported flow reversal
-    to happen first; conviction is borrowed.
-11. BEAR, round number: "SOL closes tomorrow, Thursday, at $57.44: the
-    $63.27 high fails, $60 breaks, and stops cascade toward the $58.60
-    low." — 15/25. Stop cascades are jargon soup and the level overshoots
-    support without a seller to drive it there.
-12. BULL, vague strength: "SOL closes tomorrow, Thursday, at $66.20
-    because Solana looks strong again and buyers are back." — 9/25.
-    Complete on paper, empty everywhere else; the control candidate.
+"SOL closes tomorrow, Thursday, at $59.38 as FalconX works Forward
+Industries' 636,000 SOL into the $63.27 squeeze and the chase bid runs
+out." — 141 chars. Ketajaman 4.5, level 5, alasan 4 (named seller and
+exact size, but Forward now publicly denies selling that deposit),
+risiko/invalidasi 2 (the $63.27 level is present, yet nothing says the
+call is wrong above it), keringkasan 4. Total 19.5/25.
 
-## Verdict
+## Twelve new candidates, both directions
 
-Winner: candidate 1, 24/25. Runner-up: candidate 2, 23/25.
-Candidate 2 is the sharper pure-tape call, but the judge's fifth criterion
-rewards the angle the field will not have, and only candidate 1 names a
-specific seller, an exact 636,000 SOL size, and the desk that would work
-it into the very squeeze the rest of the field is describing. It also
-keeps one catalyst only: the ETF outflow and liquidation cluster stay in
-this file as context, not in the sentence. Blind-panel check: stripped of
-labels, candidate 1 is also the only line a reader can repeat back with
-the seller, the size, and the level all intact after one read.
+1. BEAR, Samani desks + invalidation: "SOL closes tomorrow, Thursday,
+   at $59.38 as FalconX and Wintermute work 811,719 Samani-linked SOL
+   into the $63.27 squeeze; above $63.27, I am wrong." — 148 chars.
+   5 + 5 + 4.5 + 4.5 + 4 = 23/25. Bigger exact size than v1, two named
+   desks, a named person, and a terse invalidation. Loses points only
+   because "linked" is an attribution, not proof of a sale.
+2. BULL, liquidation magnet + invalidation: "SOL closes tomorrow,
+   Thursday, at $65.18 as a fourth push through $63.27 forces shorts
+   into the $65 liquidation cluster; below $62.97, I am wrong." —
+   146 chars. 5 + 5 + 3.5 + 4.5 + 4 = 22/25. Sharp, but the $65
+   breakout is the field's obvious bull script and the cluster size is
+   unquantified.
+3. BEAR, v1 seller + third rejection + invalidation: "SOL closes
+   tomorrow, Thursday, at $59.38 as FalconX works Forward's 636,000 SOL
+   into the third $63 rejection; only a close above $63.27 proves me
+   wrong." — 151 chars. 4.5 + 5 + 3.5 + 5 + 4 = 22/25. Best
+   invalidation wording, but it keeps the premise Forward denied.
+4. BEAR, triple ceiling: "SOL closes tomorrow, Thursday, at $60.03:
+   $63.00, $62.97 and $63.27 make one ceiling, and range sellers reload
+   it; above $63.27, I am wrong." — 140 chars. 4.5 + 5 + 3.5 + 4.5 +
+   4.5 = 22/25. Clean structure read, anonymous sellers.
+5. BEAR, fwdSOL redemption: "SOL closes tomorrow, Thursday, at $59.47
+   as FalconX recycles Forward's 636,000 fwdSOL-redemption SOL into the
+   $63.27 rejection; above $63.27, I am wrong." — 153 chars. 4.5 + 5 +
+   4 + 4.5 + 3.5 = 21.5/25. Most accurate mechanism, but fwdSOL is
+   jargon the judge must decode and "recycles" is vague.
+6. BEAR, CPI after hike: "SOL closes tomorrow, Thursday, at $59.64:
+   Thursday CPI after today's 25bp Fed hike forces longs who chased
+   $63.27 to cut; above $63.27, I am wrong." — 147 chars. 4.5 + 4.5 +
+   4 + 4.5 + 4 = 21.5/25. Timely and complete, but macro is what the
+   whole field will quote and it assumes the print's direction.
+7. BULL, priced-in hike relief: "SOL closes tomorrow, Thursday, at
+   $64.86: today's 25bp Fed hike was 94.9% priced, so shorts cover
+   through $63.27; below $59.94, I am wrong." — 139 chars. 4.5 + 4.5 +
+   4 + 4 + 4.5 = 21.5/25. Odd-precise number, generic covering
+   mechanism, invalidation too far away to bite.
+8. BEAR, ETF outflow: "SOL closes tomorrow, Thursday, at $59.84 after
+   FSOL led Tuesday's $12.22M SOL ETF outflow with $9.27M; only a close
+   above $63.27 proves me wrong." — 145 chars. 4 + 5 + 3.5 + 5 + 4 =
+   21.5/25. Real numbers, but a past flow is not tomorrow's seller.
+9. BEAR, BTC beta: "SOL closes tomorrow, Thursday, at $59.71 as
+   Bitcoin's post-hike slip below $50,000 drags high-beta SOL off
+   $63.27; above $63.27, I am wrong." — 140 chars. 4 + 4.5 + 3.5 +
+   4.5 + 4.5 = 21/25. Fresh fact, borrowed mechanism.
+10. BULL, soft CPI squeeze: "SOL closes tomorrow, Thursday, at $65.42:
+    a soft Thursday CPI after today's hike squeezes shorts above
+    $63.27 into the $65 cluster; below $62.97, wrong." — 152 chars.
+    4.5 + 4.5 + 3.5 + 4 + 3.5 = 20/25. Bets on an unknown print.
+11. BULL, treasury bid: "SOL closes tomorrow, Thursday, at $64.12 as
+    DeFi Development's 13th straight week of buying lifts its 2.63M SOL
+    treasury bid through $63.27." — 140 chars. 4 + 4.5 + 3.5 + 2 + 4.5
+    = 18.5/25. Named buyer, but the buying already happened and there
+    is no invalidation.
+12. BULL, stablecoin share: "SOL closes tomorrow, Thursday, at $63.96
+    as Solana's 27% share of November stablecoin transfers pulls
+    allocators back above $62.97." — 131 chars. 3.5 + 4 + 3 + 2 + 4.5
+    = 17/25. A November statistic is no reason for tomorrow's close.
+
+## Verdict: REPLACE
+
+Winner: candidate 1, 23/25, against the incumbent's 19.5/25 — a margin
+of +3.5, above the +1.5 replacement bar. It keeps v1's anchored level
+and fade direction, names a larger exact flow (811,719 SOL) across two
+desks instead of the deposit Forward says it is not selling, and adds
+the invalidation clause v1 lacked, which is the single biggest rubric
+gain (+2.5 on risiko/invalidasi alone). Blind-panel check: stripped of
+labels, candidate 1 is the only line a reader can repeat back with the
+seller, the size, the level, and the wrong-above level all intact.
