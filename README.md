@@ -9,23 +9,24 @@ Bounty: https://make.fun/bounty/u-bryanphan-sol-tomorrow-the-sharpest-one-line-c
 ## About
 
 One sentence, one exact SOL/USD call for tomorrow, one catalyst. This
-v2 entry fades the third rejection of the $63.00-$63.27 ceiling — $63.00
-on 6 December 2026, $62.97 on 7 December, $63.27 on 9 December, with SOL
-last at $62.26 late on 9 December — because a named flow is sitting over
-the rally: two wallets linked to Kyle Samani sent 811,719 SOL to FalconX
-and Wintermute in the ten days to 7 December, and the call is that the
-desks work that size into the squeeze. It replaces the v1 line, whose
-seller (Forward Industries' 636,000 SOL FalconX deposit) the company has
-since said it is not selling, and it adds the invalidation v1 lacked:
-above $63.27, the call is wrong. The target, $59.38, sits just under the
-8 December close of $59.70 and above the 9 December low of $58.88: a
-full unwind of the squeeze premium, not a crash call. The
-twelve-candidate duel behind the choice, scored 23/25 against the
-incumbent's 19.5/25, is recorded in DUEL.md.
+v3 entry is written for the Thursday final, so tomorrow is Friday: it
+replaces the v2 line, whose "tomorrow, Thursday" no longer names the
+right day and whose seller was Samani-linked flow last seen on
+7 December. The fresh seller is named and measured — on Wednesday
+9 December the US spot SOL ETFs lost $9.39M and Bitwise's BSOL was the
+only fund with any flow, a second straight session of redemptions
+after Tuesday's $12.22M exit — and Thursday's tape already faded from
+$62.41 toward $60.71, so the call is that BSOL keeps redeeming into
+that fade. The target, $59.12, sits under the 8 December close of
+$59.70 and above the 9 December low of $58.88: a bleed through $60,
+not a crash call, with the invalidation stated in the sentence —
+above $62.41, the call is wrong. The twelve-candidate duel behind the
+choice, scored 23/25 against the incumbent's 21/25 under the strict
++1.5 replacement bar for a pay-zone entry, is recorded in DUEL.md.
 
 The entry line:
 
-> SOL closes tomorrow, Thursday, at $59.38 as FalconX and Wintermute work 811,719 Samani-linked SOL into the $63.27 squeeze; above $63.27, I am wrong.
+> SOL closes tomorrow, Friday, at $59.12 as BSOL, sole seller in Wednesday's $9.39M ETF outflow, keeps redeeming into the $62.41 fade; above $62.41, I am wrong.
 
 ## Run
 

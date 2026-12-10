@@ -1,10 +1,12 @@
-"""SOL Tomorrow v2: one exact price call, one catalyst, one invalidation.
+"""SOL Tomorrow v3: one exact price call, one catalyst, one invalidation.
 
 The call is fixed in this file so every run writes byte-identical output.
-It fades the third rejection of the $63.00-$63.27 ceiling (9 Dec 2026 high
-$63.27, last $62.26 at 22:36 UTC) because two named desks, FalconX and
-Wintermute, received 811,719 SOL from Samani-linked wallets in the ten
-days to 7 Dec. Unlike v1 it states its invalidation level in the sentence.
+It replaces the v2 line for the Thursday final: v2 said "tomorrow,
+Thursday" and leaned on Samani-linked flow last seen on 7 Dec, while
+Thursday's tape faded from $62.41 toward $60.71 and Wednesday's ETF
+print showed Bitwise's BSOL as the sole seller in a $9.39M outflow,
+the second straight session of redemptions. The target, $59.12, sits
+under the 8 Dec close of $59.70 and above the 9 Dec low of $58.88.
 See DUEL.md for the twelve-candidate duel behind the choice.
 """
 
@@ -12,9 +14,9 @@ import os
 from pathlib import Path
 
 ENTRY = (
-    "SOL closes tomorrow, Thursday, at $59.38 as FalconX and Wintermute "
-    "work 811,719 Samani-linked SOL into the $63.27 squeeze; above "
-    "$63.27, I am wrong."
+    "SOL closes tomorrow, Friday, at $59.12 as BSOL, sole seller in "
+    "Wednesday's $9.39M ETF outflow, keeps redeeming into the $62.41 "
+    "fade; above $62.41, I am wrong."
 )
 
 
@@ -24,9 +26,10 @@ def main() -> None:
     assert "\n" not in text, "entry must be a single line"
     assert text.endswith("."), "entry must end as a complete sentence"
     assert ". " not in text, "entry must be one sentence, not several"
-    assert "$59.38" in text and "tomorrow, Thursday" in text, "call needs level and day"
-    assert "811,719" in text, "call needs its single named catalyst"
+    assert "$59.12" in text and "tomorrow, Friday" in text, "call needs level and day"
+    assert "$9.39M" in text and "BSOL" in text, "call needs its single named catalyst"
     assert "I am wrong" in text, "call needs its invalidation level"
+    assert len(text) == 158, f"v3 line is pinned at 158 characters, got {len(text)}"
 
     destination = Path(os.environ.get("ENTRY_OUTPUT", "/output/entry.txt"))
     destination.parent.mkdir(parents=True, exist_ok=True)
